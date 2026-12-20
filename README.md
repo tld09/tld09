@@ -11,3 +11,7 @@ Why would clearing a shopping cart erase a receipt? In my [checkout example](htt
 ### [Binary Atlas](https://github.com/tld09/Binary-Atlas) · C#, .NET, Ghidra
 
 Binary Atlas is a Windows workspace for inspecting programs and firmware without running them. You can follow a string from its file offset to the code that references it, then compare the disassembly with Ghidra’s pseudocode. I included a [searchable guide](https://github.com/tld09/Binary-Atlas/blob/main/Guide.md) for people reading a binary for the first time.
+
+---
+
+**I build tools that make the invisible parts of software visible.**
